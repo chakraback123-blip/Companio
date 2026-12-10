@@ -1,0 +1,39 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Gradle
+.gradle/
+build/
+
+# Android Studio
+*.jks
+*.keystore
+*.log
+*.lock
+
+# Video Editor
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+/exports/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

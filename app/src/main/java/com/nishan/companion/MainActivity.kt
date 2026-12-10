@@ -9,6 +9,7 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.nishan.companion.databinding.ActivityMainBinding
+import com.nishan.companion.VideoEditorDemoActivity
 
 class MainActivity : AppCompatActivity() {
 
@@ -32,6 +33,9 @@ class MainActivity : AppCompatActivity() {
         }
         b.sendButton.setOnClickListener { sendTyped() }
         b.micButton.setOnClickListener { toggleListening() }
+        b.videoEditorButton.setOnClickListener {
+            startActivity(Intent(this, VideoEditorDemoActivity::class.java))
+        }
 
         pulse = ObjectAnimator.ofPropertyValuesHolder(
             b.pulseRing,

@@ -103,4 +103,13 @@
             android:layout_height="wrap_content"
             android:text="Send" />
     </LinearLayout>
+
+    <Button
+        android:id="@+id/videoEditorButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="🎬 Video Editor Demo"
+        android:backgroundTint="#6200EE"
+        android:textColor="#FFFFFF"/>
 </LinearLayout>
